@@ -5,13 +5,13 @@ Software Developer | Computer Engineering | Full Stack, Frontend & Machine Learn
 
 ## 🚀 Sobre Mí
 
-* 🎯 Me gusta desarrollar soluciones que sean **visualmente atractivas y funcionales**
-* 🧠 Disfruto resolver problemas desde distintos enfoques
-* 🤝 Valoro la comunicación con el cliente para entender sus necesidades reales
-* 📚 Siempre estoy aprendiendo nuevas tecnologías y mejorando mis habilidades
+* Me gusta desarrollar soluciones que sean **visualmente atractivas y funcionales**
+*  Disfruto resolver problemas desde distintos enfoques
+* Valoro la comunicación con el cliente para entender sus necesidades reales
+* Siempre estoy aprendiendo nuevas tecnologías y mejorando mis habilidades
 ---
 
-## 🎯 Áreas de Interés
+## Áreas de Interés
 
 * 🌐 Desarrollo Web
 * 🎨 Diseño de Interfaces (UI)
