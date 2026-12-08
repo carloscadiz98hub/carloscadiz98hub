@@ -1,11 +1,6 @@
 # 👋 ¡Hola! Soy Carlos Cádiz Zapata
 
-🎓 Estudiante de Ingeniería Civil en Informática en la Universidad del Bío-Bío
-
-💡 Desarrollador Fullstack con mayor enfoque en el **frontend**, apasionado por crear interfaces visuales atractivas, funcionales y centradas en el usuario.
-
-🚀 Me motiva enfrentar desafíos, entender las necesidades del cliente y transformar problemas en soluciones eficientes y bien diseñadas.
-
+Software Developer | Computer Engineering | Full Stack, Frontend & Machine Learning | React, TypeScript, Node.js & Python
 ---
 
 ## 🚀 Sobre Mí
