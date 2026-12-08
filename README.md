@@ -278,7 +278,7 @@ Universidad del Bío-Bío | 2022 – 2026
 Actualmente abierto a oportunidades profesionales en desarrollo de software, Frontend, Backend, Full Stack, Inteligencia Artificial y análisis de datos.
 
 - 📧 Correo: carloscadiz2805@gmail.com
-- 💼 LinkedIn: [Carlos Cádiz Zapata](https://www.linkedin.com/in/carlos-cádiz-zapata/)
+- 💼 LinkedIn: [Carlos Cádiz Zapata](https://www.linkedin.com/in/carlos-c%C3%A1diz-zapata-9b74143ba/)
 - 💻 GitHub: [carloscadiz98hub](https://github.com/carloscadiz98hub)
 
 ---
